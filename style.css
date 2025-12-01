@@ -1,0 +1,385 @@
+/* --- Reset Global --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #e6e6e6;
+}
+
+/* --- Cabeçalho --- */
+.cabecalho-principal {
+    background-color: #dce600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    width: 100%;
+}
+
+.logo-imagem {
+    height: 40px;
+    object-fit: contain;
+}
+
+.menu-navegacao {
+    display: flex;
+    gap: 10px;
+}
+
+.botao-menu {
+    background-color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    white-space: nowrap; /* Evita quebra de linha no botão */
+}
+
+/* --- Busca --- */
+.secao-busca {
+    background-color: #e6e6e6;
+    padding: 20px;
+    text-align: center;
+}
+
+.texto-promocional {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.barra-pesquisa {
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.icone-busca {
+    font-size: 18px;
+    margin-right: 10px;
+    color: #000;
+}
+
+.input-busca {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    color: #333;
+}
+
+/* --- Banner --- */
+.secao-banner {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.imagem-fundo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.mascara-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.titulos-banner h2 {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.titulos-banner h1 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.botao-destaque {
+    background-color: #cddc39;
+    color: black;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* --- Acomodações --- */
+.secao-acomodacoes {
+    padding: 20px;
+    background-color: #e6e6e6;
+    max-width: 1200px; /* Limite para telas gigantes */
+    margin: 0 auto;
+}
+
+.cabecalho-secao {
+    margin-bottom: 20px;
+}
+
+.titulo-amarelo {
+    color: #cddc39;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    font-size: 16px;
+    color: #000;
+    font-weight: 500;
+}
+
+/* Grid Layout */
+.grade-quartos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.cartao-quarto {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.imagem-quarto {
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.detalhes-quarto {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex-grow: 1; /* Garante que os cards tenham altura igual */
+}
+
+.detalhes-quarto h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.cartao-quarto:nth-child(1) h3, 
+.cartao-quarto:nth-child(2) h3 {
+    text-transform: uppercase;
+}
+
+.detalhes-quarto p {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #333;
+}
+
+/* --- Rodapé --- */
+.rodape-principal {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.imagem-fundo-rodape {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.conteudo-rodape {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo-reserva {
+    color: #cddc39;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.icone-whatsapp-box {
+    background-color: white;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.imagem-wpp {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.telefone-contato {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* =========================================
+   MEDIA QUERIES (RESPONSIVIDADE)
+   ========================================= */
+
+/* Breakpoint 1024px (Tablet Horizontal / Laptop pequeno) */
+@media (max-width: 1024px) {
+    .secao-acomodacoes {
+        padding: 15px;
+    }
+    
+    .grade-quartos {
+        gap: 10px; /* Reduz espaço entre cards */
+    }
+}
+
+/* Breakpoint 720px (Tablet Vertical / Celular Grande) */
+@media (max-width: 720px) {
+    .cabecalho-principal {
+        padding: 10px 15px;
+    }
+
+    .titulos-banner h1 {
+        font-size: 18px; /* Reduz tamanho do titulo do banner */
+    }
+
+    /* Transforma a grid de 2 colunas em 1 coluna para leitura melhor */
+    .grade-quartos {
+        grid-template-columns: 1fr; 
+    }
+
+    .imagem-quarto {
+        height: 180px; /* Aumenta um pouco a altura da imagem já que o card ficou largo */
+    }
+    
+    .detalhes-quarto p {
+        font-size: 13px; /* Aumenta um pouco a letra para facilitar leitura */
+    }
+}
+
+/* Breakpoint 480px (Celular Padrão) */
+@media (max-width: 480px) {
+    /* Ajuste do Header: Logo em cima, botões embaixo */
+    .cabecalho-principal {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container-logo {
+        margin-bottom: 5px;
+    }
+
+    /* Busca */
+    .texto-promocional {
+        font-size: 14px;
+    }
+
+    .barra-pesquisa {
+        padding: 8px 15px;
+    }
+
+    .input-busca {
+        font-size: 12px;
+    }
+
+    /* Banner Hero menor */
+    .secao-banner {
+        height: 250px;
+    }
+
+    .titulos-banner h1 {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+    
+    .botao-destaque {
+        padding: 10px 30px;
+        font-size: 14px;
+    }
+
+    /* Ajuste de margens gerais */
+    .secao-acomodacoes {
+        padding: 10px;
+    }
+
+    .imagem-quarto {
+        height: 160px;
+    }
+
+    /* Rodapé ajustado */
+    .rodape-principal {
+        height: 250px;
+    }
+    
+    .titulo-reserva {
+        font-size: 20px;
+    }
+    
+    .icone-whatsapp-box {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .imagem-wpp {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .telefone-contato {
+        font-size: 16px;
+    }
+}
